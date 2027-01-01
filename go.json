@@ -1,12 +1,12 @@
 {
-  "id": "79afc37b-a7fb-466d-b5b6-db2ab8a2117f",
-  "createdAt": "2027-01-01T17:19:57.395Z",
+  "id": "40908ee1-6cb6-462f-9de1-b49c7fa9218e",
+  "createdAt": "2027-01-01T20:47:43.105Z",
   "runtimeVersion": "exposdk:58.0.0",
   "launchAsset": {
-    "key": "bundle-jegz1_u4jsXMSQ94w2GcBvnBcVTumvcUjjEhDvQIAxA",
-    "hash": "jegz1_u4jsXMSQ94w2GcBvnBcVTumvcUjjEhDvQIAxA",
+    "key": "bundle-FWx7TZUOQlFN-fE-a5G4Byhr7yr4f3R6Cyb-x8aWBGA",
+    "hash": "FWx7TZUOQlFN-fE-a5G4Byhr7yr4f3R6Cyb-x8aWBGA",
     "contentType": "application/javascript",
-    "url": "https://voimix.github.io/Slovo-preview/_expo/static/js/ios/index-ce26e966f44bb9a03087f069861b0138.js"
+    "url": "https://voimix.github.io/Slovo-preview/_expo/static/js/ios/index-d5eeb0813aabf81d32893372166c4026.js"
   },
   "assets": [
     {
@@ -92,6 +92,146 @@
       "contentType": "audio/mpeg",
       "fileExtension": ".mp3",
       "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/matthew-5-12.c96907d8853bca9aeca2039657ff0999.mp3"
+    },
+    {
+      "key": "001f5de30887a7b967da527c74d72372",
+      "hash": "o5UTAqbR6uquNXIzDd6_FuBEuCwA0KWHFzOOKouvlyA",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-father.001f5de30887a7b967da527c74d72372.mp3"
+    },
+    {
+      "key": "e815a555cffbc859cf09ef83f5b8dd23",
+      "hash": "crbKOFBvUbOludUIBLVHJ1-Ycvbw4Y7C3q3XG87PGD4",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-mary.e815a555cffbc859cf09ef83f5b8dd23.mp3"
+    },
+    {
+      "key": "95c8cba3c7541b1dd3b74fb0d7714509",
+      "hash": "EnyEELtuWWI2mwrU2UySPk789sH-04qXSug3lp-ERZw",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-jesus.95c8cba3c7541b1dd3b74fb0d7714509.mp3"
+    },
+    {
+      "key": "3c7d769ef1558dc115ddd0cda09fdbe0",
+      "hash": "QIDliYvxGbijY12qaouSmRMU8I8-MZXn1vVcTuoa6_8",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-publican.3c7d769ef1558dc115ddd0cda09fdbe0.mp3"
+    },
+    {
+      "key": "74209ab817fb9dc29ad8ddedd55e2bab",
+      "hash": "b0eemEnpI1YVXJgVgkdzZFogb1KlV_9dzAmunYKUsUA",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-praise.74209ab817fb9dc29ad8ddedd55e2bab.mp3"
+    },
+    {
+      "key": "de44402496fdde273c1cd05421ba50ec",
+      "hash": "RHK4S7RvwJxzUXMaV0jScTRgUyDhNVYghWC0kJMVdhc",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-spirit.de44402496fdde273c1cd05421ba50ec.mp3"
+    },
+    {
+      "key": "a86887b6f83644c04f92e7570b8828a3",
+      "hash": "2kxg3EV-9JpEfHKestD2mwhQpP5enjCpw5z4cEo_psI",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-trinity.a86887b6f83644c04f92e7570b8828a3.mp3"
+    },
+    {
+      "key": "3647866240ac0023a60d40a82a7194c2",
+      "hash": "3TWcKEeEnjUGH4A4m_HMipU3cie4PTjIeY6Csd0wRjM",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-healing.3647866240ac0023a60d40a82a7194c2.mp3"
+    },
+    {
+      "key": "ae7290e21881dce43827724c6dc10acd",
+      "hash": "gs2Op-TItjZFAJeNkNeKs5fa1spT5kJVqq_CsQ0fCm4",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-help.ae7290e21881dce43827724c6dc10acd.mp3"
+    },
+    {
+      "key": "2863e3b090fd17df9f259c5509c744f6",
+      "hash": "u4aZzNd8OJRBvtebLc9OZwjLuv6ouD_GHZWboEHE4TY",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-morning.2863e3b090fd17df9f259c5509c744f6.mp3"
+    },
+    {
+      "key": "c091b2e1f13b91d5c79331608b1911df",
+      "hash": "4xlTBAY9RAup127Mc1rljRlSIOiKCoDAofPpzxIf_J0",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-sleep.c091b2e1f13b91d5c79331608b1911df.mp3"
+    },
+    {
+      "key": "8df90a974182b41f9ef07968ba67c774",
+      "hash": "7uygCX52b7BLRSap43Y7pmp_cU7Vf3CQ62Xlsue6DMQ",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-family.8df90a974182b41f9ef07968ba67c774.mp3"
+    },
+    {
+      "key": "2335e801e70081f4ecb183e956d5d4b6",
+      "hash": "txzQAR3AADCCJ68sXf7IvcTc2LKoqgGbWH1mHpSoVgw",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-departed.2335e801e70081f4ecb183e956d5d4b6.mp3"
+    },
+    {
+      "key": "926fec081f691d9d9e97bfc35d629b64",
+      "hash": "vdKbocLRP6ZpuZ_ikXSMqJjnJDx1I7b-f9gWkJ_StZ4",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-nicholas.926fec081f691d9d9e97bfc35d629b64.mp3"
+    },
+    {
+      "key": "ed4d633697922d839fe8a90e095ac155",
+      "hash": "XOzdvslFO2LSLBLgawZt0Hsa3IUK0DByq09jzdgVlek",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-matrona.ed4d633697922d839fe8a90e095ac155.mp3"
+    },
+    {
+      "key": "c0287c9c6a97438c8c1ff7ed53661aac",
+      "hash": "8GW1c-N6XSLUz7BxdLLenP5xeSIMC-vtKJzic_9fq5g",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-road.c0287c9c6a97438c8c1ff7ed53661aac.mp3"
+    },
+    {
+      "key": "68aec3edecda720b4a2b608f596230d6",
+      "hash": "zPHzCIGshTANIDHBU2Wm9v1TY99SKQM22P4-dWkFwfU",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-thanks.68aec3edecda720b4a2b608f596230d6.mp3"
+    },
+    {
+      "key": "69c2f8a8e6f179c2ea8390095a9c7e7e",
+      "hash": "frRTPQtn65lDCNHji4fRuXdSIQKOCsp4MprDa_72sA8",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-meal.69c2f8a8e6f179c2ea8390095a9c7e7e.mp3"
+    },
+    {
+      "key": "e5f71d2b2a59ae23b268034379e847cb",
+      "hash": "MlYnOFRbg10QT6--mzuRj6_7XQz1NidvfSD7d2GkTz0",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-holy.e5f71d2b2a59ae23b268034379e847cb.mp3"
+    },
+    {
+      "key": "0ea86065772c66030abf4d59bb897bb6",
+      "hash": "hEw8Rd072joA0ohDNzgBxIPoPfoSmgHyentdLDz06QQ",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/prayer-hope.0ea86065772c66030abf4d59bb897bb6.mp3"
     }
   ],
   "metadata": {},
