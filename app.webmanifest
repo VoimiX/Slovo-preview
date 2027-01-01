@@ -1,0 +1,17 @@
+{
+  "name": "Слово",
+  "short_name": "Слово",
+  "lang": "ru",
+  "display": "standalone",
+  "background_color": "#fcf8f1",
+  "theme_color": "#fcf8f1",
+  "scope": "./",
+  "start_url": "./",
+  "icons": [
+    {
+      "src": "slovo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

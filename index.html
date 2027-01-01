@@ -23,6 +23,11 @@
         flex: 1;
       }
     </style>
+    <link rel="manifest" href="./app.webmanifest">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Слово">
+    <link rel="apple-touch-icon" href="./slovo.png">
+    <meta name="theme-color" content="#fcf8f1">
   </head>
 
   <body>
@@ -31,5 +36,8 @@
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
   <script src="/Slovo-preview/_expo/static/js/web/index-f3094c4cf6d54eab92cb37a85b36c9bb.js" defer></script>
+  <script>
+    if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
+  </script>
 </body>
 </html>
