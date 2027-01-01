@@ -1,12 +1,12 @@
 {
-  "id": "5856d9ca-9b29-4321-9b3b-f734f50e764f",
-  "createdAt": "2027-01-01T16:28:47.643Z",
+  "id": "842ddaf6-a8bc-41f6-8d8e-2a48bee348d1",
+  "createdAt": "2027-01-01T16:36:52.151Z",
   "runtimeVersion": "exposdk:58.0.0",
   "launchAsset": {
-    "key": "bundle-5KOuaWOF0wHmZpTDkbnra9Hwhk0uj__ZgNp9IFmkr2Q",
-    "hash": "5KOuaWOF0wHmZpTDkbnra9Hwhk0uj__ZgNp9IFmkr2Q",
+    "key": "bundle-xREwUgo0ttsPcoiwXdb-mxAlZFcM67wruWSrl3C5nY4",
+    "hash": "xREwUgo0ttsPcoiwXdb-mxAlZFcM67wruWSrl3C5nY4",
     "contentType": "application/javascript",
-    "url": "https://voimix.github.io/Slovo-preview/_expo/static/js/ios/index-965e285d9a6db6d6c700d15a40ada2f6.js"
+    "url": "https://voimix.github.io/Slovo-preview/_expo/static/js/ios/index-05bf663bc21b7d7ea0126bd50d6c808c.js"
   },
   "assets": [
     {
