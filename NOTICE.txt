@@ -1,5 +1,7 @@
 Слово. Синодальный перевод (RUSSYN), public domain. https://ebible.org/details.php?id=russyn
 
+Елизаветинская Библия, синодальное издание 1900 г., общественное достояние. Подготовка текста и перевод в гражданский шрифт — only.bible. https://only.bible/ru/bible/elizabeth-civ/
+
 Lora
 
 Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".

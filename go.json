@@ -1,12 +1,12 @@
 {
-  "id": "15e3c0d2-84e2-4af6-b7ff-8891cc63b7c2",
-  "createdAt": "2027-01-01T15:45:31.518Z",
+  "id": "d5122ab1-7d42-4a6e-b3cf-7592c2f23338",
+  "createdAt": "2027-01-01T16:08:51.231Z",
   "runtimeVersion": "exposdk:58.0.0",
   "launchAsset": {
-    "key": "bundle-JdsrU_My6gzlDg-RAU_ViTMrwzBH7_PptDf9e7RnoVc",
-    "hash": "JdsrU_My6gzlDg-RAU_ViTMrwzBH7_PptDf9e7RnoVc",
+    "key": "bundle-dkJtDJSFyAZ8Pie_XxopnqUXtiTExwCe7BislkL-sjw",
+    "hash": "dkJtDJSFyAZ8Pie_XxopnqUXtiTExwCe7BislkL-sjw",
     "contentType": "application/javascript",
-    "url": "https://voimix.github.io/Slovo-preview/_expo/static/js/ios/index-264447ab5a45eb2277263f4645bade57.js"
+    "url": "https://voimix.github.io/Slovo-preview/_expo/static/js/ios/index-cd8f2350b0adfd1a7ae0e30a0c3991e7.js"
   },
   "assets": [
     {
@@ -22,6 +22,27 @@
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
       "url": "https://voimix.github.io/Slovo-preview/assets/node_modules/@expo-google-fonts/lora/500Medium/Lora_500Medium.2e5042f11715005795c8ed4ba772b40e.ttf"
+    },
+    {
+      "key": "e162423311fbcba179104835ee0352d5",
+      "hash": "GdVkSJvPpWzlw4EVeROSlvTLKFPTrQVBFLLUAzbKigA",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/psalm-022.e162423311fbcba179104835ee0352d5.mp3"
+    },
+    {
+      "key": "20d812512c778eebaf19a6ba3fdc3383",
+      "hash": "txSs4tpwUkgE6taiUweIXFghvCA2xGWI5efu-E2OnnA",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/psalm-116.20d812512c778eebaf19a6ba3fdc3383.mp3"
+    },
+    {
+      "key": "232663450ee16e33b41c591f49430c4e",
+      "hash": "kVl6-LO5AIles9dsQTmpFKelgg-pD-3D8GJTfv8rDoo",
+      "contentType": "audio/mpeg",
+      "fileExtension": ".mp3",
+      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/psalm-150.232663450ee16e33b41c591f49430c4e.mp3"
     },
     {
       "key": "01e36e593643e25e3f3fb87675950b85",
@@ -71,27 +92,6 @@
       "contentType": "audio/mpeg",
       "fileExtension": ".mp3",
       "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/matthew-5-12.c96907d8853bca9aeca2039657ff0999.mp3"
-    },
-    {
-      "key": "e162423311fbcba179104835ee0352d5",
-      "hash": "GdVkSJvPpWzlw4EVeROSlvTLKFPTrQVBFLLUAzbKigA",
-      "contentType": "audio/mpeg",
-      "fileExtension": ".mp3",
-      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/psalm-022.e162423311fbcba179104835ee0352d5.mp3"
-    },
-    {
-      "key": "20d812512c778eebaf19a6ba3fdc3383",
-      "hash": "txSs4tpwUkgE6taiUweIXFghvCA2xGWI5efu-E2OnnA",
-      "contentType": "audio/mpeg",
-      "fileExtension": ".mp3",
-      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/psalm-116.20d812512c778eebaf19a6ba3fdc3383.mp3"
-    },
-    {
-      "key": "232663450ee16e33b41c591f49430c4e",
-      "hash": "kVl6-LO5AIles9dsQTmpFKelgg-pD-3D8GJTfv8rDoo",
-      "contentType": "audio/mpeg",
-      "fileExtension": ".mp3",
-      "url": "https://voimix.github.io/Slovo-preview/assets/assets/audio/psalm-150.232663450ee16e33b41c591f49430c4e.mp3"
     }
   ],
   "metadata": {},
